@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Okul Kartı</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .school-card {
+            width: 350px;
+            height: 220px;
+            background-color: #ffffff;
+            border: 2px solid #000;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            display: flex;
+            flex-direction: row;
+        }
+
+        .photo {
+            width: 90px;
+            height: 120px;
+            border: 1px solid #000;
+            background-color: #cccccc;
+            margin-right: 20px;
+            object-fit: cover;
+        }
+
+        .info {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .info h2 {
+            margin: 0 0 10px 0;
+            font-size: 20px;
+        }
+
+        .info p {
+            margin: 4px 0;
+            font-size: 16px;
+        }
+
+        .info .label {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="school-card">
+        <!-- Fotoğraf eklemek için src değiştirin -->
+        <img class="photo" src="fb.jpg" alt="Hüseyin Mert Dinçer">
+        <div class="info">
+            <h2>Hüseyin Mert Dinçer</h2>
+            <p><span class="label">Okul Numarası:</span> 2179</p>
+            <p><span class="label">E-posta:</span> dincerhmert@gmail.com</p>
+            <p><span class="label">Alan:</span> Bilişim Teknolojileri</p>
+        </div>
+    </div>
+</body>
+</html>
